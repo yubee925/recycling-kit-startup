@@ -34,6 +34,33 @@
 
 > 페르소나 검토는 작성자의 설계 검토이며 실제 사용자 측정치가 아니에요.
 
+## 참고 자료
+
+직접 만들지 않은 내용은 아래 자료에서 발췌·참고했어요. 원문 파일은 저작권 때문에 저장소에 올리지 않고 목록만 남겼어요.
+
+카드의 '근거' 표시(S 번호)와 같아요. 자료 확인일은 2026.10.05예요(S2는 2026.12.11 재확인). 원가 검토에 쓴 인쇄·용지 가격 출처는 `research/w13-cost-price-review.xlsx`의 "출처" 시트에 있어요.
+
+| 번호 | 자료 | 기관 |
+|---|---|---|
+| S1 | [성북소리 2026년 1월호 「재활용쓰레기 올바른 분리배출 방법」](https://sb.newstool.co.kr/view.php?aid=17033&eid=8991) | 성북구청 |
+| S2 | [「동별 생활쓰레기 배출 및 수거시간 일정표」](https://www.sb.go.kr/www/selectBbsNttView.do?bbsNo=91&key=5927&nttNo=9502164) | 성북구청 |
+| S3 | [내 손안에 서울 「알쏭달쏭 쓰레기 분리배출…올바른 방법은?」](https://mediahub.seoul.go.kr/archives/2000154) | 서울특별시 |
+| S4 | [내 손안에 서울 「재활용품 분리배출, 4가지만 기억하세요」](https://opengov.seoul.go.kr/mediahub/22105405) | 서울특별시 |
+| S5 | [스마트컨슈머 「재질별 분리배출」](https://www.kca.go.kr/smartconsumer/sub.do?menukey=7740) | 한국소비자원 |
+| S6 | [찾기쉬운 생활법령정보 「분리배출 요령 및 재활용 방법」](https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1452&ccfNo=2&cciNo=1&cnpClsNo=2) | 법제처 |
+| S7 | [「재활용품 분리배출」](https://www.junggu.seoul.kr/content.do?cmsid=14189) | 서울 중구청 |
+| S8 | [「재활용품 분리배출 방법」](https://www.gangseo.seoul.kr/env/env0101) | 서울 강서구청 |
+| S9 | [「종이팩, 그냥 버리면 안돼요!」](https://news.seoul.go.kr/env/archives/565087) | 서울특별시 |
+| S10 | [내 손안에 서울 「집콕으로 늘어난 배달용기, 올바른 분리배출 요령은?」](https://mediahub.seoul.go.kr/archives/2001407) | 서울특별시 |
+| S11 | [[알쓸분잡 #2] 헷갈리는 분리배출](https://news.seoul.go.kr/env/archives/558269) | 서울특별시 |
+| S12 | [스마트클린 성북 (대형폐기물·소형폐가전 안내)](https://smartclean.sb.go.kr/online/bulky/guide) | 성북구청 |
+| S13 | [내 손안에 서울 「고무장갑은 재활용? 종량제봉투? 서울시 배출기준 마련」](https://mediahub.seoul.go.kr/archives/2014828) | 서울특별시 |
+| S14 | [「재활용품 비해당 품목 배출요령」](https://news.seoul.go.kr/env/?p=558699) | 서울특별시 |
+| S15 | [「재활용 비해당 품목 배출요령」](https://www.junggu.seoul.kr/content.do?cmsid=16602) | 서울 중구청 |
+| S16 | [「헷갈리는 분리배출 기준, 서울시가 알려드립니다!」](https://news.seoul.go.kr/env/archives/564022) | 서울특별시 |
+| S17 | [재활용가능자원의 분리수거 등에 관한 지침(기후에너지환경부훈령 제18호)](https://xn--oy2b29bd3a601b.kr/front/bbsList.do?bbsId=BBS_0003) | 기후에너지환경부 |
+| S18 | [서울특별시 성북구 폐기물 관리 조례(조례 제1628호)](https://law.go.kr/LSW/ordinInfoP.do?ordinSeq=1980379) | 국가법령정보센터 |
+
 ---
 
 <sub>가천대학교 스마트시티학과·도시계획학 전공 · [다른 과제 보기](https://github.com/yubee925)</sub>
